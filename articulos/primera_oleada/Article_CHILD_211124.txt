@@ -1,0 +1,391 @@
+Factors associated with nomophobia in schoolchildren aged 9 to 13 years
+Mercedes Sánchez-Martíneza, Rosalía Jódarb, Eva Pilar Lópezc, Nélida Conejoc, Juan Pedro Martínez-Ramónd and Carmen Chivite-Cebollac.
+aDepartmental Area of Medicine, Faculty of Health Sciences. Catholic University of Avila Santa Teresa de Jesus, Avila, Spain.
+bDepartmental Area of Psychology, Faculty of Health Sciences. Catholic University of Murcia San Antonio, Murcia, Spain.
+cDepartmental Area of Nursing, Faculty of Health Sciences. Catholic University of Avila Santa Teresa de Jesus, Avila, Spain.
+dDepartment of Developmental and Educational Psychology, Faculty of Psychology and Speech Therapy, University of Murcia, Spain.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abstract
+Background: Nomophobia is a common health problem that has been studied little in childhood. Method: We analyzed this phenomenon in Spanish schoolchildren aged 9 to 13 years and the associated factors. The data were collected from January to March 2020 among 482 students of both sexes in 4th, 5th and 6th grades of Primary Education and 1st and 2nd grades of Compulsory Secondary Education in one school in Badajoz and three in Avila (Spain). The information was obtained with the 32-item Nomophobia Scale by López et al (2023) with scores between 32 and 160 points. Results: The mean nomophobia score was higher in girls (M=65.4) than in boys (M=60.1; p<.005), differences that were maintained in their three dimensions: psychological, social and biological. The main factors associated with nomophobia were female sex, using social networks (M=72.8; p<.001), watching series (M=70; p<.001) or movies (M=69.3; p<.001), taking photos and videos (M=65.9; p<.001), using a cell phone during the whole week (M=64; p<.05), and having ever consumed tobacco (M=81.8; p<.001) or alcohol (M=82.1; p<.001). Conclusions: To prevent nomophobia in children, it is necessary to promote face-to-face interactions and delay the onset of cell phone use.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Key Practitioner Message (de 3 a 6 puntos)
+* The use of mobile phones in the general population is increasing, although this topic is little studied in children. 
+
+* Overexposure to these devices can produce important consequences such as increased rates of nomophobia, a phenomenon studied in adolescents, but not sufficiently studied in children.
+
+* The mean nomophobia score obtained with the 32-item Nomophobia Scale by López et al (2023) was higher in girls than in boys.
+
+* The results of this study reveal that children, at an early age between 9 and 13 years old, are already showing indicators of nomophobia, a worrying fact. 
+
+* The most important factors associated with nomophobia have been detected, which facilitates the identification of schoolchildren at risk of suffering from it.
+
+* These results will help parents, educators and health personnel (psychologists, doctors and nurses) to identify children with nomophobia or at risk of nomophobia and it will be in the framework of Primary Care and School Nursing where more research can be carried out to prevent the pathological use of mobile phones and associated health factors.
+
+Keywords: biopsychosocial, nomophobia, prevalence, school children.
+
+
+
+Introduction
+According to the survey on equipment and use of information and communication in households in 2023 in Spain (INE, 2023) 71% of people aged 10 to 15 years use a cell phone, slightly more than one point more than in 2022. Specifically, 23% of those under 10 years of age have used a cell phone in the last three months, reaching 96% of those aged 15.
+Smartphones and the Internet have revolutionized communication and connectivity, enabling easy global connections through messaging applications, social networks and video calls. This has strengthened interpersonal relationships, fostered collaboration, and bridged the gap between geographically distant family members (De Masi, 2022). However, despite these benefits, there is a growing consensus that recognizes the negative impacts of digital technologies on human interactions and physical and mental health, and in almost all areas of modern life (Allcott, 2022; Wacks, 2021).
+The ability of the cell phone to generate pleasant feelings such as freedom, independence and constant connectivity has contributed to its excessive, dependent and problematic, ultimately addictive, use (Ahmed, 2011). In fact, the ease of being permanently connected can lead to feeling highly dependent on mobile devices (Buctot, 2020; Jahrami, 2023; WHO, 2019). Nomophobia is a public health problem, a product of the current digital era, characterized by the irrational fear of being left without a cell phone or Internet connection (Jahrami, 2023; Rodríguez-García et al., 2020). It is related to smartphone addiction (Durak, 2019; Galhardo, 2022), to Internet addiction (Gezgin et al., 2018) and to the use or addiction to social networks (Ramos- Soler, 2021). Nomophobia can cause a harmful imbalance in daily activities, derived from the pathological fear or distress of not being in contact with a cell phone or computer (Anshari et al., 2019; Bragazzi, 2014), which can be aggravated by not having a battery charger. Mehmet et al. (2021) showed that, as daily smartphone uses increase, adolescents feel lonelier and more anxious and consequently show more nomophobic behaviors.
+Nomophobia has been mainly researched in university students (Arpaci, 2017; Ayar, 2018; Jelleli, 2023; Osorio-Molina, 2021; Schwaiger, 2020), but it is little studied in early childhood, where the cell phone has become a tool for families to calm, entertain and put children to sleep since they are very young (Kabali et al. 2015). Some research (Galhardo, 2022; Hasebrink et al., 2009) has identified children and adolescents as specifically vulnerable to the harmful effects of technology.
+Given the scarce knowledge about nomophobia in childhood, the present study aimed to examine the distribution of nomophobia, and to identify associated factors, in Spanish schoolchildren aged 9 to 13 years.
+
+Materials and Methods
+Procedure
+This was a quantitative study with a cross-sectional and ex post facto design. With respect to the procedure, in the first place, the directors or heads of studies of the educational centers were contacted to present the research and request their collaboration, and they were shown the project, highlighting the need to know the use that children make of cell phones to guide the prevention of nomophobia. Subsequently, and once consent had been obtained, a date and time was agreed upon for the research team to go to the educational centers and for the children to respond in writing to the questionnaire in person. The participants were informed of the purpose of the study and participated voluntarily and could withdraw at any time without adverse consequences. Following the guidelines of the Helsinki protocol, data treatment was carried out in such a way as to always ensure confidentiality and anonymity. The study was approved by the Research Ethics Committee of the Universidad San Pablo CEU (code 431/20/25).
+Participants
+Convenience sampling was used, selecting one school in Badajoz and three in Avila, both public and private Spanish schools. Of the classrooms of 4th, 5th and 6th grades of primary education and 1st and 2nd grades of secondary education, 592 students between 9 and 13 years of age responded to the survey. Of these, N = 482 were finally analyzed, with 18.88% of missing data (n = 110), which were excluded because the questionnaires were not completed correctly.
+Instruments
+Information was collected through a questionnaire on cell phone use, family relationships, academic performance, and tobacco and alcohol consumption (see Appendix 1).
+The Scale of Nomophobia by López et al. (2023) was also completed. It consisted of 32 items, with five-choice Likert-type responses (from Never to Strongly Agree), on three dimensions: psychological, social and biological. The psychological dimension consisted of 10 items, with a Cronbach's alpha value of.841 (p<.001); the social dimension consisted of 17 items, with a Cronbach's alpha of.885 (p<.001); and the biological dimension consisted of 5 items, with a Cronbach's alpha of.665 (p<.001). Thus, each of the spheres shows reasonable internal consistency. And the total scale of 32 items showed a Cronbach's alpha of.924 with a value of p<.001. The total scale score ranged from 32 to 160, with the highest score corresponding to a more intense presence of nomophobia. The duration of data collection was approximately 30 minutes per student.
+Data analysis
+Statistical analyses were descriptive, and parametric and nonparametric tests for contrasting means were used, specifically the Student’s t-test and the Kruskal-Wallis test, respectively. The analyses were performed with IBM (2016) SPSS Statistics for Windows, version 24.0.
+
+Results
+The characteristics of the N = 482 children with complete information on the study variables are shown in Table 1. Almost 100% of the schoolchildren used a cell phone, 87% already had their own cell phone, and the mean age at which they had their first terminal was 8. 3 years (SD= 3. 8). Most schoolchildren used it to chat, take photos and videos, watch videos, play games, access social networks, and watch movies and series. 63.9% used it during the week and 34.2% used it only on weekends. Likewise, 35.8% used it throughout the day and 39.9% only in the evening.
+Nomophobia score was higher in girls (M=65.4) than in boys (M=60.1; p<.05). These sex differences were maintained in the psychological, social and biological nomophobia dimensions, but it was in girls that nomophobia, and more specifically the social dimension, had a higher mean score (Mmales =29.3; Mfemales=32. 6; p<.001) (Table 2). These results showed were indicators of nomophobia and, therefore, that they were making inappropriate use of the smartphone.
+
+Nomophobia score was higher when using social networks (p<.001), using video (p<.05), watching series (p<.001), using chat (p<.001), taking photos and videos with the cell phone (p<.001), and watching movies and series (p<.001). These associations held for all three dimensions of nomophobia and were stronger in the social dimension (Table 3).
+
+Nomophobia, and in its three dimensions, were higher when the cell phone was used throughout the week than when it was used only from Monday to Friday or only on weekends (p<.05 in all cases), with significant differences between these uses and their relationship with nomophobia. This trend was maintained in the different dimensions of nomophobia (Table 4).
+
+Likewise, scores on the nomophobia scale were higher in those who had ever smoked or consumed alcohol (p<.05) in all cases. This was also observed in each of the three dimensions of nomophobia (Table 5).
+
+Discussion
+This study shows that nomophobia was higher in girls than boys aged 9 to 13 years. In addition, the main factors associated with nomophobia were female sex, using social networks, watching series or movies, taking photos and videos, using a cell phone all week, and having ever consumed tobacco or alcohol. Thus, taking these results into account, it can be seen that smartphone use is inappropriate from an early age, as indicators of nomophobia appear.
+In this research, the results on differences in nomophobia by sex are consistent with those of most research in adolescents (Galhardo, 2022; León-Mejía et al., 2020; Moreno-Guerrero et al., 2020; Osorio-Molina et al., 2019) or among university population (Rodríguez-Sabiote, 2020). Other research found no significant association between sex and nomophobia (El-Ashry, 2024), although it is true that the study population was aged between 18 and 64 years.
+The higher score in the social dimension in girls than in boys may be related to the emotional dimension of preadolescents, which is higher in girls, who turn social networks into virtual spaces that gratify their emotional needs and allow them to express their feelings and shape the perception that others have of them (Ramos-Soler, 2021).
+The higher score in nomophobia when using social networks is consistent with the findings of Zeynep (2022) in university students. The results of another study in a population aged 12 to 16 years (Ramos-Soler, 2021) confirm the existence of a correlation between nomophobia in adolescents and their habit of consuming social networking mobile applications on a daily and constant basis.
+
+Watching series or movies and taking photos and videos were also associated with nomophobia, but it is not possible to compare with other studies conducted, as they have not been found in the literature published so far. It is reasonable to think that those children who use the cell phone to do these activities will be more likely to suffer from nomophobia, as they spend more time with the cell phone in their hands, in fact, several studies (Sureka et al., 2020; Yildirim et al., 2016 ) have confirmed that the longer the time spent using the cell phone the higher the risk of suffering from nomophobia.
+Children who use cell phones all week have more nomophobia than those who use them only on weekends. These data are like those of Anusuya (2021) in university population, where it was observed that using the cell phone for more than 5 hours a day is a relevant predictor of nomophobia. Similar results were also obtained in the study by Schwaiger (2020). What is more, the massive use of cell phones seems to promote the increase of nomophobia, particularly among young people (Sureka et al., 2020; Yildirim et al., 2016). This situation could explain why children who watch series or movies and those who take photos and videos, as they spend more time with these devices, are more likely to be at risk of nomophobia, as discussed above.
+Eventually, in a recent study carried out in La Coruña (Spain) among adolescents (Díaz- Geada, 2024), in which more than a quarter of them had nomophobia, this was associated with tobacco consumption in the last month and with alcohol consumption. These results are consistent with those of the current study in children, although it is true that this association may not be due to the consumption of alcohol and tobacco itself, but to the older age of those who have already consumed these drugs, since the use of cell phones increases with age.
+Strengths and limitations of the study
+This study has several strengths: a) a questionnaire has been used to measure nomophobia in children in Spain with good reliability and construct validity; b) this questionnaire is a valid method to identify children with nomophobia early and design intervention proposals to detect nomophobia early in school and health care system, as well as to analyze the predictors of nomophobia; and c) it is a study of nomophobia and its psychological, social and biological dimensions which will allow us to achieve a more exhaustive knowledge of nomophobia considering its dimensions in order to better understand it.
+However, some limitations are also found. First, having used anonymous and self-administered questionnaires might introduce some biases and inaccuracies, which could be corrected with device use monitoring applications. Second, the cross-sectional study design does not allow us to assess changes over time or to establish causality. Third, a convenience sample was used, which may limit the generalizability of the results.
+Conclusions and recommendations
+The results of this study reveal that children, at an early age between 9 and 13 years old, are already showing indicators of nomophobia, a worrying fact. The most important factors associated with nomophobia have been detected, which facilitates the identification of schoolchildren at risk of suffering from it.
+This research was carried out before the COVID-19 pandemic. The restrictions imposed on the general population for its control have favored the increased use of cell phones and electronic devices even in schoolchildren (Nagata, 2022; Werling, 2021), so it will be interesting to continue conducting post-pandemic research, which will allow us to compare this change of habit in the use of technology and the health consequences associated with this behavior.
+
+Acknowledgments
+We would like to offer our most sincere thanks to the students who participated in this study, their parents, teachers and directors of the different centers, who have allowed us the data collection process.
+
+Data availability statement
+The data that support the findings of this study are available on request from the corresponding author. The data is not publicly available due to privacy or ethical restrictions.
+
+
+Ethical Considerations
+The study was approved by the San Pablo CEU University Research Ethics Committee (CEINDO), approval code: 431/20/25.
+Parents were asked for informed consent for the participation of their children in this research. The research was governed by the Organic Law 3/2018, of December 5, on Personal Data Protection and guarantee of digital rights. Both parents and participants were informed that the use of the data was for research purposes and that they could exercise their right at any time not to continue in the study.
+Funding
+This research did not receive external funding.
+Disclosure of Interest
+The authors declare that they have no conflicts of interest to declare.
+
+Correspondence
+Mercedes Sánchez-Martínez. Departmental Area of Medicine, Faculty of Health Sciences. Catholic University of Avila Santa Teresa de Jesus, Avila, Spain. E-mail: mercedes.sanchez@ucavila.es 
+
+
+
+
+References
+
+Ahmed, Q., and K. Perji. 2011. “Mobile phone to youngsters: Necessity or addiction.” African Journal of Business Management 5: 12512-12519. https://www.doi.org/1o.4103/psychiatry.IndianJPsychiatry_361_18
+Allcott, H., M. Gentzkow, and L. Song. 2022. “Digital addiction.” American Economic Review 112 (7): 2424–2463. https://doi.org/10.1257/aer.20210867 
+Anshari, M., Y. Alas, and E. Sulaiman. 2019. “Smartphone addictions and nomophobia among youth. Vulnerable Child.” Journal of Youth Studies 14 (3): 242-247. https://doi.org/10.1080/17450128.2019.1614709
+Anusuya, G. S., H. Dinah, B. Arumugam, R. C. Karthik., R. Annamalai, and E. Mani. 2021. “A Cross-sectional Study on Nomophobia among Undergraduate Medical Students in Chennai, India.” Journal of Clinical and Diagnostic Research 15 (12): LC09-LC12. https://doi.org/10.7860/JCDR/2021/51757.15772  
+Arpaci, I., M. Balo?glu, H. I. Özteke, and S. Kesici. 2017. “Individual differences in the relationship between attachment and nomophobia among college students: The mediating role of mindfulness.” Journal of Medical Internet Research 19: e404. https://www.doi.org/10.2196/jmir.8847
+Ayar, D., G. Özalp, E. Z. Özdemir, and S. M. Bekta. 2018. “The effect of problematic Internet use, social appearance anxiety, and social media use on nursing students’ nomophobia levels.” CIN Computers, Informatics, Nursing 36: 589-595. https://www.doi.org/10.1097/CIN.0000000000000458 
+Buctot, D. B., N. Kim, and S. H. Kim. 2020. “The role of nomophobia and smartphone addiction in the lifestyle profiles of junior and senior high school students in the Philippines.” Social Sciences Humanities Open 2 (1): 100035 https://doi.org/10.1016/j.ssaho.2020.100035 
+Bragazzi, N. L., and G. Del Puente. 2014. “A proposal for including nomophobia in the new DSM-V.” Psychological Research and Behavior Management 7: 155-160. https://doi.org/10.2147/PRBM.S41386
+De Masi, A., and W. Wac. 2022. “The importance of smartphone connectivity in quality of life.” In Quantifying quality of life: Incorporating Daily Life into Medicine, coordinated by K. Wac, and S. Wulfovich, 523–551. Cham: Springer International Publishing. https://doi.org/10.1007/978-3-030-94212-0_23 
+Díaz-Geada, A., L. Moure-Rodríguez, N. Mallah, M. Corral, M. L. Platas Ferreiro, and F. Caamaño-Isorna. 2024. “Nomophobia and alcohol, tobacco, and cannabis consumption in adolescents in Galicia.” Cyberpsychology, Behavior and Social Networks 27 (4): 261-267. https://doi.org/10.1089/cyber.2023.0408 
+Durak, H. Y. 2019. “Investigation of nomophobia and smartphone addiction predictors among adolescents in Turkey: Demographic variables and academic performance.” The Social Science Journal 56 (4): 492–517. https://doi.org/10.1016/j.soscij.2018.09.003
+El-Ashry, A. M., M. M. El-Sayed, E. S. A. Elhay, S. M. Taha, M. H. R. Atta, H. A. Hammad, and M. A. Khedr. 2024. “Hooked on technology: Examining the co-occurrence of nomophobia and impulsive sensation seeking among nursing students.” BMC Nursing 23 (1): 18. https://doi.org/10.1186/s12912-023-01683-1 
+Galhardo, A., D. Loureiro, I. Massano-Cardoso, and M. Cunha. 2022. “Adaptation of the European Portuguese version of the Nomophobia Questionnaire for adolescents, factor structure and psychometric properties.” International Journal of Mental Health and Addiction 10: 1-18. https://doi.org/10.1007/s11469-022-00754-9 
+Gezgin, D. M., O. Cakir, and S. Yildirim. 2018. “The relationship between levels of nomophobia prevalence and internet addiction among high school students: the factors influencing nomophobia.” International Journal of Research in Education and Science 4: 215–225. https://doi.org/10.21890/ijres.383153
+Hasebrink, U., S. Livingstone, L. Haddon, and K. Ólafsson. 2009. Comparing children’s online opportunities and risks across Europe: Cross-national comparisons for EU Kids Online. LSE, London: EU Kids Online.
+IBM Corp. Released 2016. IBM SPSS Statistics for Windows, Version 24.0. Armonk, NY: IBM Corp.
+Instituto Nacional de Estadística (INE) (2023, 28 de noviembre). Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares [Survey on Equipment and Use of Information and Communication Technologies in Households]. https://www.ine.es/prensa/tich_2023.pdf 
+Jahrami, H., F. Fekih Romdhane, S. R. Pandi-Perumal, A. S. BaHammam, and M. V. Vitiello. 2023. “Global research evidence on nomophobia during 2008-2022: a bibliometric analysis and review.” Psychology, Health & Medicine 16: 1-16. https://doi.org/10.1080/13548506.2023.2268888 
+Jelleli, H., O. Hindawi, M. Rebhi, M. Ben Aissa, M. Saidane, A. R. Saad, and N. Guelmami. 2023. “Psychometric evidence of the Arabic version of Nomophobia Questionnaire among physical education students.” Psychology Research and Behavior Management 30 (16): 2383-2394. https://doi.org/10.2147/PRBM.S416312 
+Kabali, H. K., M. M. Irigoyen, R. Nunez-Davis, J. G. Budacki, S. H. Mohanty, K. P. Leister, and R. L. Jr. Bonner. 2015. “Exposure and use of mobile media devices by young children.” Pediatrics 136 (6): 1044-1050. https://doi.org/10.1542/peds.2015-2151 
+León-Mejía, A., E. Calvete, C. Patino-Alonso, J. M. Machimbarrena, and J. González-Cabrera. 2020. “Nomophobia Questionnaire (NMP-Q): Factorial structure and cut-of points for the Spanish version.” Adicciones 33 (2): 137-148. https://doi.org/10.20882/adicciones.1316 
+López, S., S. González, C. M. Chivite, M. D. V. Ramírez-Durán, R. Jódar, and M. Sánchez-Martínez. 2023. “Diseño y validación de una escala para medir la nomofobia en niños de 9 a 13 años [Design and validation of a scale to measure nomophobia in children 9 to 13 years of age].” Atención Primaria 55 (1): 102528. https://doi.org/10.1016/j.aprim.2022.102528 
+Mehmet, K., B. Kemal, and I. K. Fatma. 2021. “Duration of daily smartphone usage as an antecedent of nomophobia: exploring multiple mediation of loneliness and anxiety.” Behaviour & Information Technology 40 (1): 85–98. https://doi.org/10.1080/0144929X.2019.1673485
+Moreno-Guerrero, A. J., I. Aznar-Díaz, P. Cáceres-Reche, and A. M. Rodríguez-García. 2020. “Do age, gender and poor diet influence the higher prevalence of nomophobia among young people?” International Journal of Environmental Research and Public Health 17(10), 3697. https://doi.org/10.3390/ijerph17103697 
+Nagata, J. M., C. A. Cortez, C. J. Cattle, K. T. Ganson, P. Iyer, K. Bibbins-Domingo, and F. C. Baker. 2022. “U.S. Screen time use among US adolescents during the COVID-19 pandemic: Findings from the Adolescent Brain Cognitive Development (ABCD) study.” JAMA Pediatrics 176: 94-96, http://dx.doi.org/10.1001/jamapediatrics.2021.4334.
+Osorio-Molina, C., M. B. Martos-Cabrera, M. J. Membrive-Jiménez, K. Vargas-Roman, N. Suleiman-Martos, E. Ortega-Campos, and J. L. Gómez-Urquiza. 2021. “Smartphone addiction, risk factors and its adverse effects in nursing students: A systematic review and meta-analysis.” Nurse Education Today 98: 104741. https://doi.org/10.1016/j.neSD.2020.104741 	
+Ramos-Soler, I., E. López-Sánchez, and C. Quiles-Soler, 2021. “Nomophobia in teenagers: digital lifestyle, social networking and smartphone abuse.” Communication & Society 34 (4): 17-32. https://doi.org/10.15581/003.34.4.17-32 
+Rodríguez-García, A., A. Moreno-Guerrero, and J. López Belmonte. 2020. “Nomophobia: An Individual’s Growing Fear of Being without a Smartphone. A Systematic Literature Review.” International Journal of Environmental Research and Public Health 17 (2): 580. https://www.doi.org/10.3390/ijerph17020580
+Rodríguez-Sabiote, C., J. Álvarez-Rodríguez, D. Álvarez-Ferrándiz, and F. Zurita-Ortega. 2020. “Development of nomophobia profiles in education students through the use of multiple correspondence analysis.” International Journal of Environmental Research and Public Health 17(21), 8252. https://doi.org/10.3390/ijerph17218252 
+Sureka, V., S. Suma, S. Subramanian, S. Brinda, N. Bhagyashree, K. Ramya, and M. Ganesh. 2020. “Prevalence of nomophobia and its association with stress, anxiety and depression among students.” Biomedicine 40 (4): 522–525. https://doi.org/10.51248/.v40i4.333
+Schwaiger, E., and R. Tahir. 2020. “Nomophobia and its predictors in undergraduate students of Lahore, Pakistan.” Heliyon 6 (9): e04837. https://doi.org/10.1016/j.heliyon.2020.e04837  
+Wacks, Y., and A. M. Weinstein. 2021. “Excessive smartphone use is associated with health problems in adolescents and young adults.” Frontiers in Psychiatry 12, 669042. https://doi.org/10.3389/fpsyt.2021.669042   
+Werling, A. M., S. Walitza, and R. Drechsler. 2021. “Impact of the COVID-19 lockdown on screen media use in patients referred for ADHD to child and adolescent psychiatry: An introduction to problematic use of the internet in ADHD and results of a survey.” Journal of Neural Transmission 128: 1033-1043, http://dx.doi.org/10.1007/s00702-021-02332-0  
+World Health Organization (WHO). 2019. Management of substance abuse. Dependence syndrome. https://wdr.unodc.org/wdr2019/
+Yildirim, C., E. Sumuer, M. Adnan, and S. Yildirim. 2016. A growing fear: Prevalence of nomophobia among Turkish college students. Information Development 32(5), 1322–1331. https://doi.org/10.1177/0266666915599025
+Zeynep, P., Y. P?nar Aylin, and O. Kadir Burak. 2022. “Examining loneliness and nomophobia in terms of different variables.” International Journal of Psychology 13 (S1): 36-53. https://dergipark.org.tr/en/download/article-file/1473268
+Appendix 1
+
+DATA COLLECTION QUESTIONNAIRE (DCQ)
+Fill out clearly and legibly:
+
+Fill in the following box with numbers
+Mark with an “X” your answer
+
+2. SexMaleFemale3. Do you use a mobile phone?YesNoIf you do not use a cell phone, answer questions 7 to 14The mobile phone I use is…MineFamilyFriends4. If you have a cell phone, at what age did you have it?years 5. What do you use your cell phone for?
+(You can check several options)Social networkingWatching videosPlayingChattingTaking pictures or photosSeeing filmsWatching seriesWrite other uses that do not appear above:6. I use my cell phone... 
+(You can check several options)All weekFrom Monday to FridayAt the weekend7. I use the cell phone... 
+(You can check several options)All dayIn the morningIn the afternoonAfter dinner8. What was your average grade last year? 
+(On scale of 10)Insufficient (less than 5)Sufficient (5)Good
+(6)Outstanding(7 - 8)Excellent       (9-10)
+
+9. Who do you live with?My father and motherParent only
+Others10. The relationship you have with your family you consider...Very badBadFairGoodVery good11. Have you ever smoked?YesNo12. Do you currently smoke?YesNo13. Have you ever drank alcohol without your parents?YesNo14. Do you currently drink alcohol?YesNo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table 1. Characteristics of the study sample (N =482).
+
+Continuous variablesMediaStandard
+deviationAverage age11.61.4Age of first cell phone. years8.33.8Categorical variablesn%Age (years)9-111833812-1329962SexMale20442.3Female27857.7Type of schoolPublic408.3Agreed44291.7Urban46897.1Rural142.9Course4th Grade Primary6112.75th Grade Primary5411.26th Grade Primary12525.91st C.S.E.11824.52nd C.S.E.12425.7Use mobileYes47999.4No30.6Whose cell phone do you useOwn41886.7%From family6313.1%.From friend10.2% 0Uses of cell phonesSocial Networking26755.4Watch videos35673.9Play35673.9Chat37878.4Taking photos and videos35874.3Watch movies or series25051.9Time of useAll week30863.9Monday to Friday91.9The weekend16534.2Time of day of useAll day17235.8In the morning102.1In the afternoon19239.9
+In the afternoon and after dinner5912.2Note. C.S.E.: Compulsory Secondary Education.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table 2. Scores on the nomophobia scale and its dimensions according to gender.
+
+Total N=482Children
+n =204Girls
+n =278Mean differencesMean (SD)Mean (SD)Mean (SD)p
+Nomophobia
+
+63.20 (20.1)
+60.1 (18.6)65.4 (21).002Psychological Dimension23.12 (8.1)22.2 (7.7)23.8 (8.4).015Social Dimension31.2 (11.4)29.3 (10.7)32.6 (11.7)<.001Biological Dimension8.8 (2.9)8.6 (2.6)9.1 (3.1).047Note. SD: Standard Deviation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table 3. Scores on the nomophobia scale and its dimensions according to cell phone use.
+They do use RRSS n=267They do not use RRSS n=215Mean differencesThey do use videos
+n =356Do not use videos
+n =126Mean differencesThey do watch series n =133Do not watch series n =349Mean differencesMean (SD)Mean (SD)pMean (SD)Mean (SD)pMean (SD)Mean (SD)pNomophobia72.8 (19.1)51.3 (14.3)<.00164.6 (19.7)59.2 (20.1).00670 (21.6)60.6 (19)<.001Psychological Dimension26.2 (7.8)19.2 (6.7)<.00123.8 (7.9)21.2 (8.5).00225.4 (8.5)22.3 (7.8)<.001Social Dimension37 (10.5)23.9 (7.8)<.00131.8 (11.2)29.5 (11.8).02935.1 (12)29.7 (10.8)<.001Biological Dimension9.5 (3.4)8.1 (1.8)<.0019 (3.1)8.4 (2.3).0149.4 (3.5)8.6 (2.6).009
+They do use chat 
+n=378Do not use chat
+n=104
+Mean differencesThey do take photos and videos
+n=358They do not take photos and videos 
+n=124
+Mean differencesThey do watch movies 
+n =117Do not watch movies n =365
+Mean differencesMean (SD)Mean (SD)pMean (SD)Mean (SD)pMean (SD)Mean (SD)pNomophobia66.5 (20.0)51.3 (15.9)<.00165.9 (20.3)55.4 (17.7)<.00169.3 (22.3)61.2 (19.1)<.001Psychological Dimension24.1 (8.0)19.5 (7.3)<.00124 (8.2)20.6 (7.5)<.00125.2 (8.6)22.4 (7.8).001Social Dimension33.3 (11.2)23.6 (8.5)<.00132.9 (11.5)26.4 (9.5)<.00134.7 (12.6)30.1 (10.7)<.001Biological Dimension9 (3.0)8.3 (2.2).0029 (3.0)8.4 (2.5).0099.4 (3.6)8.7 (2.6).030
+Note. SD: Standard Deviation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table 4. Scores on the nomophobia scale and its dimensions according to the time of the week when the cell phone is used.
+
+
+Median 
+All week
+Median
+ Monday to Friday
+Median
+ Weekend
+
+    pNomophobia645854<.001Psychological dimension232121.003Social dimension322825<.001Biological dimension887.010Note. SD: Standard Deviation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table 5. Scores on the nomophobia scale and its dimensions according to tobacco and alcohol consumption.
+
+If they have ever smoked n=35Have never smoked n=447Mean differencesIf they have ever consumed alcohol
+n=57Have never consumed alcohol 
+n=425Mean differencesMean (SD)Mean (SD)pMean (SD)Mean (SD)pNomophobia81.8 (20.9)61.7 (19.3)<.00182.1 (20.1)60.6 (18.8)<.001Psychological Dimension28.7 (8.1)22.7 (7.9)<.00129.8 (8.6)22.2 (7.6)<.001Social Dimension42.3 (12.1)30.3 (10.9)<.00141.4 (11.4)29.8 (10.7)<.001Biological Dimension10.8 (3.3)8.7 (2.8)<.00110.8 (3.7)8.6 (2.7)<.001Note. SD: Standard Deviation.
+
+
+
+2
+
+
+
+

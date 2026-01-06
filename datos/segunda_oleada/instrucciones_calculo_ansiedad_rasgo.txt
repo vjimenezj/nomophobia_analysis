@@ -1,0 +1,68 @@
+Inventario de Ansiedad Estado - Rasgo (STAIC) (adaptación Española) (Seisdedos, 1990).
+
+
+Nombres y Apellidos: 							Edad:
+Fecha:
+
+PRIMERA PARTE (Rasgo, única considerada)
+1. Me siento calmado 				1      2      3
+2. Me encuentro inquieto				1      2      3
+3. Me siento nervioso 				1      2      3
+4. Me encuentro descansado				1      2      3
+5. Tengo miedo 					1      2      3
+6. Estoy relajado 					1      2      3
+7. Estoy preocupado 					1      2      3
+8. Me encuentro satisfecho 				1      2      3
+9. Me siento feliz 					1      2      3
+10. Me siento seguro 					1      2      3
+11. Me encuentro bien 				1      2      3
+12. Me siento molesto				1      2      3
+13. Me siento agradable 				1      2      3
+14. Me encuentro atemorizado 			1      2      3
+15. Me encuentro confuso 				1      2      3
+16. Me siento animoso 				1      2      3
+17. Me siento angustiado 				1      2      3
+18. Me encuentro alegre 				1      2      3
+19. Me encuentro contrariado 			1      2      3
+20. Me siento triste 					1      2      3
+SEGUNDA PARTE
+1. Me preocupa cometer errores 					1      2      3
+2. Siento ganas de llorar 						1      2      3
+3. Me siento desgraciado 						1      2      3
+4. Me cuesta tomar una decisión 					1      2      3
+5. Me cuesta enfrentarme a mis problemas 				1      2      3
+6. Me preocupo demasiado 						1      2      3
+7. Me encuentro molesto 						1      2      3
+8. Pensamientos sin importancia me vienen a la cabeza 
+    y me molestan 							1      2      3
+9. Me preocupan las cosas del colegio 				1      2      3
+10. Me cuesta decidirme en lo que tengo que hacer 			1      2      3
+11. Noto que mi corazón late más rápido 				1      2      3
+12. Aunque no lo digo, tengo miedo 					1      2      3
+13. Me preocupo por cosas que puedan ocurrir 			1      2      3
+14. Me cuesta quedarme dormido por las noches 			1      2      3
+15. Tengo sensaciones extrañas en el estómago 			1      2      3
+16. Me preocupa lo que los otros piensen de mi 			1      2      3
+17. Me influyen tanto los problemas, que no puedo
+      olvidarlos durante un tiempo 					1      2      3
+18. Tomo las cosas demasiado en serio 				1      2      3
+19. Encuentro muchas dificultades en mi vida 			1      2      3
+20. Me siento menos feliz que los demás chicos			1      2
+
+
+Corrección STAIC
+Escala A                                        Escala B
+1                                                         2
+4                                                         3
+6                                                         5
+8                                                         7
+9                                                        12
+10                                                      14
+11                                                      15
+13                                                      17
+16                                                      19
+18                                                       20
+
+La escala A hay que invertir los ítems. 
+Una vez invertida la escala A, se suman ambas escalas y aparece el resultado en Ansiedad Rasgo. 
+Posteriormente, hay que pasar la puntuación directa al percentil, la tabla se encuentra en el “manual cuestionario STAIC niños y adolescentes” pág. 19. El punto de corte es a partir del percentil 90, como indica el artículo del archivo “artículo problemas emocionales”. Sólo se utilizará la Ansiedad Rasgo en este estudio.
