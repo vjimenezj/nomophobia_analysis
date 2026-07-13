@@ -1,0 +1,144 @@
+==============================================================
+  NOMOPHOBIA MEDIATION ANALYSIS — FULL REPLICATION SCRIPT
+  Generated: 2026-05-12 20:28 
+==============================================================
+
+Data loaded. Initial N: 592 
+
+--- Sample composition reported in the manuscript ---
+
+Age: M = 11.54, SD = 1.42, range = 9-13, valid n = 582
+Girls: n = 330, 57.49% of valid sex reports
+Boys:  n = 244, 42.51% of valid sex reports
+
+       school_year   n   pct
+ 4th grade Primary  77 13.01
+ 5th grade Primary  70 11.82
+ 6th grade Primary 146 24.66
+      1st year ESO 149 25.17
+      2nd year ESO 150 25.34
+
+Schools represented: 5 
+School-level public/private and urban/rural descriptors are study metadata, not variables in this analysis file.
+
+--- Item-level missingness (before listwise deletion) ---
+
+         variable missing_n missing_pct
+        Social_23        25        4.22
+          Psico_3        24        4.05
+          Psico_6        24        4.05
+        Social_25        24        4.05
+          Psico_5        23        3.89
+         Psico_10        23        3.89
+        Social_11        23        3.89
+        Social_13        23        3.89
+        Social_22        23        3.89
+        Social_24        23        3.89
+          Psico_7        22        3.72
+        Social_20        22        3.72
+        Social_21        22        3.72
+           Bio_26        22        3.72
+           Bio_30        22        3.72
+          Psico_4        21        3.55
+        Social_16        21        3.55
+        Social_17        21        3.55
+           Bio_29        21        3.55
+          Psico_1        20        3.38
+          Psico_8        20        3.38
+        Social_12        20        3.38
+        Social_18        20        3.38
+           Bio_27        20        3.38
+           Bio_28        20        3.38
+           Bio_31        20        3.38
+           Bio_32        20        3.38
+          Psico_2        19        3.21
+          Psico_9        19        3.21
+        Social_14        19        3.21
+        Social_15        19        3.21
+       Nota_media        19        3.21
+        Social_19        18        3.04
+ Relacion_familia         4        0.68
+
+Complete cases: 497 of 592 
+Excluded by listwise deletion: 95 
+
+Final analytic sample: N = 497 
+
+--- Table 1: Descriptive statistics ---
+
+         Variable   N    Mean      SD Min P25 Median P75 Max
+ Relacion_familia 497  4.6740  0.6110   2   4      5   5   5
+       Nota_media 497  3.8370  0.8658   1   3      4   4   5
+      Score_Total 497 63.5252 20.3680  32  47     61  78 142
+ Score_Psychology 497 23.0966  8.1468  10  17     22  28  50
+     Score_Social 497 34.3742 12.3923  17  24     33  43  75
+ Score_Biological 497  6.0543  2.0268   5   5      5   6  20
+
+--- Scale reliability (Cronbach's alpha) ---
+
+Total (32 items):      0.9224 
+Psychological (10):    0.8403 
+Social (17):           0.8828 
+Biological (5):        0.6457 
+
+--- Table 2: Bivariate Pearson correlations ---
+
+            Family Grades Nomo_Total Nomo_Psych Nomo_Social Nomo_Bio
+Family       1.000  0.136     -0.176     -0.170      -0.162   -0.095
+Grades       0.136  1.000     -0.189     -0.129      -0.217   -0.059
+Nomo_Total  -0.176 -0.189      1.000      0.908       0.955    0.561
+Nomo_Psych  -0.170 -0.129      0.908      1.000       0.756    0.479
+Nomo_Social -0.162 -0.217      0.955      0.756       1.000    0.443
+Nomo_Bio    -0.095 -0.059      0.561      0.479       0.443    1.000
+
+p-values:
+            Family Grades Nomo_Total Nomo_Psych Nomo_Social Nomo_Bio
+Family      0.0000 0.0024      1e-04     0.0001       3e-04   0.0347
+Grades      0.0024 0.0000      0e+00     0.0041       0e+00   0.1870
+Nomo_Total  0.0001 0.0000      0e+00     0.0000       0e+00   0.0000
+Nomo_Psych  0.0001 0.0041      0e+00     0.0000       0e+00   0.0000
+Nomo_Social 0.0003 0.0000      0e+00     0.0000       0e+00   0.0000
+Nomo_Bio    0.0347 0.1870      0e+00     0.0000       0e+00   0.0000
+
+--- Mediation analysis (nonparametric bootstrap, 5000 resamples) ---
+
+
+Causal Mediation Analysis 
+
+Nonparametric Bootstrap Confidence Intervals with the Percentile Method
+
+               Estimate 95% CI Lower 95% CI Upper p-value    
+ACME           0.042638     0.014673     0.080021  0.0008 ***
+ADE            0.149578     0.027956     0.269493  0.0160 *  
+Total Effect   0.192217     0.080376     0.307351  0.0012 ** 
+Prop. Mediated 0.221824     0.065556     0.670687  0.0020 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Sample Size Used: 497 
+
+
+Simulations: 5000 
+
+
+--- Individual path coefficients ---
+
+Path a  (Family -> Nomophobia):     b =  -5.8691, SE = 1.4748, t = -3.980, p = 0.0001, 95% CI [-8.7667, -2.9714]
+Path b  (Nomophobia -> Grades):     b =  -0.0073, SE = 0.0019, t = -3.830, p = 0.0001, 95% CI [-0.0110, -0.0035]
+Path c' (Family -> Grades, direct): b =   0.1496, SE = 0.0632, t =  2.366, p = 0.0184, 95% CI [0.0253, 0.2738]
+Path c  (Family -> Grades, total):  b =   0.1922, SE = 0.0631, t =  3.046, p = 0.0024, 95% CI [0.0682, 0.3162]
+
+Standardized text summary: total association = 0.1357 SD; indirect component = 0.0301 SD
+
+null device 
+          1 
+null device 
+          1 
+Fig1_PathDiagram saved.
+Fig2_MediationEffects saved.
+
+==============================================================
+  Analysis complete.
+  Results:   C:\Users\Victor\Documents\Desktop\nomophobia_analysis\outputs\figures\01_wave1_mediation\analysis_results.txt 
+  Figures:   C:\Users\Victor\Documents\Desktop\nomophobia_analysis\outputs\figures\01_wave1_mediation 
+==============================================================

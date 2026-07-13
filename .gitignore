@@ -1,1 +1,5 @@
 github_PAT.txt
+.Rlibs/
+.Rhistory
+*.rds
+archive/

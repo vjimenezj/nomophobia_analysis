@@ -1,162 +1,0 @@
-Mapping Severe Child Nomophobia with Hierarchical Clustering and ROC
-Victor Jiméneza, Carmen Chivite-Cebollab, Rosalía Jódarc, Eva Pilar Lópezb, María-Nélida Conejo-Pérezb, and Mercedes Sánchez-Martíneza*
-aDepartment of Quantitative Methods, CUNEF Universidad, Madrid, Spain
-bDepartmental Area of Nursing, Faculty of Health Sciences. Catholic University of Avila Santa Teresa de Jesus, Avila, Spain.
-cDepartmental Area of Psychology, Faculty of Medicine. Catholic University of Murcia San Antonio, Murcia, Spain.
-dDepartmental Area of Medicine, Faculty of Health Sciences. Catholic University of Avila Santa Teresa de Jesus, Avila, Spain.
-* Corresponding author. E-mail: mercedes.sanchez@ucavila.es (Sánchez-Martínez M)
-
-Acknowledgments
-We would like to offer our most sincere thanks to the students who participated in this study, their parents, teachers and directors of the different centers, who have allowed us the data collection process. 
-Conflict of interest statement 
-The authors declare that they have no conflicts of interest to declare.
-
-
-
-
-
-
-
-
-
-
-
-
-
-ABSTRACT
-Background and aims: Nomophobia, the anxiety associated with smartphone separation, is well-studied in adolescents and adults, but less so in younger children. This study aimed to evaluate nomophobia severity among Spanish children aged 9–13 in urban settings and establish a data-driven cutoff for identifying severe risk.
-Methods: A sample of 1,153 children with weekly smartphone use from seven urban schools (populations >50,000) completed the 32-item Nomophobia Questionnaire for Children (NQC) and the STAIC State Anxiety measure. Hierarchical clustering grouped NQC scores into severity categories, followed by Receiver Operating Characteristic (ROC) analysis to determine a severe-risk threshold.
-Results: Hierarchical clustering identified two groups: a “Low-to-Moderate Nomophobia” cluster (96.88%; n=1,117, M=65.29, SD=17.28) and a “Severe Nomophobia” cluster (3.12%; n=36, M=114.61, SD=12.71). ROC analysis established a cutoff of 101.5 (AUC=0.993, sensitivity=0.889, specificity=0.979), with 4.86% (n=56) exceeding this threshold. Children above the cutoff showed higher state anxiety (M=38.68 vs. 36.83, p=0.019, d=0.38), with no significant sex differences.
-Discussion: Most children exhibited mild to moderate nomophobia, but ~5% displayed severe levels associated with increased state anxiety and phone use duration. The NQC ? 101.5 cutoff effectively identifies this at-risk minority without overestimating prevalence, offering a practical screening tool.
-Conclusions: Combining hierarchical clustering and ROC analysis yielded a robust threshold (NQC ? 101.5) for detecting severe nomophobia in urban Spanish children, highlighting a small subgroup at elevated psychological risk. Future studies should validate this cutoff cross-culturally and longitudinally to guide early interventions.
-
-
-
-INTRODUCTION
-
-Smartphones are ubiquitous in modern urban life, providing instant access to information, social networks, and diverse applications (1,2). This shift has fostered global connectivity, linking geographically distant individuals (3). However, alongside these benefits, excessive smartphone use is increasingly tied to adverse physical and mental health outcomes (4–6). One emerging concern is nomophobia—the anxiety triggered by separation from one’s mobile device—now considered a potential public health challenge in our hyper-connected age (4,7,8).
-Prevalence estimates for nomophobia vary widely, from 6% to nearly 99%, reflecting diverse cultural contexts and methodological inconsistencies (7–14). Research has largely centered on older adolescents and university students, with some studies reporting mild, moderate, and severe nomophobia rates of 24%, 56%, and 17%, respectively (4,15–19). In contrast, younger children aged 9–13 remain underexplored, despite evidence linking nomophobia to anxiety, stress, and functional impairments (4,9), and daily smartphone use to loneliness and heightened anxiety in adolescents (20). 
-This gap is particularly relevant in Spain, where 69.6% of 10–15-year-olds regularly use smartphones (21). Urban children often gain access early, frequently with limited supervision, raising concerns about maladaptive habits (22–25). Given their developmental vulnerability, pre-adolescents may be especially susceptible to technology’s negative effects  (22,23). Identifying severe nomophobia—beyond mild or moderate levels—could thus be key to prioritizing prevention and intervention efforts.
-To address this, we examine nomophobia among Spanish children aged 9–13 in urban settings, where smartphone access is near-universal (7,24). Using hierarchical clustering and Receiver Operating Characteristic (ROC) analysis, we pursue two aims: (1) to estimate nomophobia severity in this cohort, and (2) to establish a conservative, data-driven cutoff for severe risk, validated against state anxiety and phone exposure duration. This binary threshold seeks to pinpoint a vulnerable minority—found to be ~5% in our sample—offering educators, parents, and clinicians a practical tool to detect when smartphone-related anxiety signals a need for support. This aligns with calls to curb problematic digital dependencies early  (7).
-
-
-METHODS
-
-Participants
-This study recruited 1,233 Spanish children from seven urban schools (Madrid, Valladolid, Ávila, cities with populations >50,000), ensuring widespread smartphone exposure. After excluding one participant with an invalid response pattern (all NQC items scored ‘4’) and filtering for ages 9–13 with weekly smartphone use, the final sample was 1,153 children. This sample is distinct from the validation study of the Nomophobia Questionnaire for Children (NQC; López et al., 2023), which involved 592 participants in Badajoz and Ávila.
-
-Procedure
-This quantitative, cross-sectional study employed an ex post facto design. School directors were contacted to secure collaboration, highlighting nomophobia prevention through understanding children’s smartphone use. Data collection occurred from February to April 2024, with the research team visiting participating schools. Children completed questionnaires online via Google Forms in the classroom under supervision, ensuring standardized administration. Participants and parents were informed of the study’s aims, provided digital consent through the platform, and could withdraw without consequence. Data confidentiality and anonymity adhered to the Helsinki protocol. The study was approved by the Research Ethics Committee of Universidad San Pablo CEU (code 431/20/25).
-
-Measures
-1. Nomophobia Questionnaire for Children (NQC)
-o The Spanish child-specific adaptation by (24) was employed. This 32-item inventory captures psychological (emotional regulation and dependency), social (social connectivity), and biological (physiological and behavioral symptoms) elements of nomophobia (e.g., “I get anxious if I can’t use my phone when I want”). Each item is scored on a 5-point Likert scale (1?=?“Strongly disagree,” 5?=?“Strongly agree”), yielding possible total scores between 32 and 160. Higher values indicate greater nomophobia severity. In the current sample, the NQC demonstrated excellent internal consistency (Cronbach’s alpha = 0.91), supporting its reliability for assessing nomophobia in Spanish children.
-2. Anxiety Assessment
-o The State-Trait Anxiety Inventory for Children (STAIC) measured situational anxiety via its 20-item State Anxiety subscale, delivered online. Scores sum reverse-coded positive items (e.g., “I feel calm”) and negative items (e.g., “I feel nervous”), ranging from 20–60, with higher scores indicating greater anxiety. The STAIC showed good internal consistency in this study (Cronbach’s alpha = 0.847), confirming its adequacy for evaluating anxiety in this population.
-3. Demographic and Smartphone Usage
-o Age and sex were documented, along with children’s approximate daily smartphone usage (daily/weekend/weekdays) and years since first phone ownership to contextualize phone-exposure levels.
-Data Analysis
-Analyses were conducted in R (version 4.4.2). Online responses were cleaned, excluding one outlier (NQC=128, all ‘4’s). Descriptive statistics (means, SDs, frequencies) summarized NQC and STAIC State Anxiety scores.
-
-1. Cluster-Based Identification of Severe-Risk Nomophobia
-o Hierarchical clustering used the agnes algorithm (R package cluster) with complete linkage and Euclidean distances on NQC scores. Dendrogram inspection identified two clusters: “Low-to-Moderate” (96.88%, n=1,117) and “Severe” (3.12%, n=36).
-2. ROC-Derived Cutoff Criterion
-o A ROC analysis (using the pROC package) was performed to refine the classification boundaries. Cluster membership (Severe vs. Low-to-Moderate Nomophobia) served as the reference, while the continuous NQC total score was the predictor.
-o Multiple thresholds were examined, with the final cutoff chosen based on maximizing specificity and Youden’s index. This approach aimed to correctly flag only those likely to experience impactful nomophobia-related impairments. The cutoff (101.5) achieved AUC=0.993, sensitivity=0.889, and specificity=0.979, weighted by severe-cluster prevalence (3.12%), using the “closest.topleft” method.
-3. Inferential Statistics and Validity Checks
-o Between-Group Comparisons: Independent-samples t-tests compared STAIC State Anxiety between severe- vs. low-to-moderate-nomophobia groups (NQC ? 101.5 vs. < 101.5). Cohen’s d provided effect sizes for group differences.
-o Sex Differences: Additional t-tests assessed whether boys and girls differed in NQC total scores.
-o Correlational Analyses: Pearson’s correlations determined how NQC total scores related to STAIC State Anxiety, aligning with reports that nomophobia correlates with various anxiety indicators.
-o Statistical significance was set at p?<?.05 throughout.
-Ethical Considerations and Funding
-The study adhered to the ethical standards of San Pablo CEU University Research Ethics Committee (CEINDO, approval code: 431/20/25) and complied with Spanish regulations for research involving minors. Each child’s anonymity and the right to withdraw were firmly upheld. No external grants supported this research, and the authors declare no conflicts of interest. The authors acknowledge the collaboration of participating schools, educators, families, and other administrative staff in enabling data collection. This study with file number 11172/2024, has received funding from the Call For Research Grants On Avila Topics (Gran Duque de Alba), 2024 (general modality and young researchers).
-
-RESULTS
-
-Sample Description
-Of 1,233 initial participants, 1,153 children aged 9–13 from seven urban Spanish schools completed all measures after excluding one outlier (all NQC items scored ‘4’). Mean age was 11.70 years (SD=2.40), and 53% were girls. No major violations of normality or missing data were detected.
-Hierarchical Clustering
-Using complete-linkage hierarchical clustering on total Nomophobia Questionnaire for Children (NQC) scores, a two-cluster solution was visually identified from the dendrogram (Figure 1). One large cluster (“Low-to-Moderate Nomophobia”) and a much smaller, distinct cluster (“Severe Nomophobia”) emerged, suggesting a clear separation in nomophobia severity (Figure 1).
-Descriptive Statistics by Cluster
-Table 1 summarizes each cluster’s characteristics. The Low-to-Moderate Nomophobia cluster accounted for 96.88% of the sample (n?=?1,117), displaying a mean NQC score of 65.29 (SD?=?17.28). By contrast, the Severe Nomophobia cluster comprised 3.12% (n?=?36) with an elevated mean NQC score of 114.61 (SD?=?12.71). A Welch’s t-test (t?=??19.92, df???37, p?<?.001) indicated the difference between these two groups was highly significant and represented a large effect size (Cohen’s d?=?2.95). The distribution of the NQC scores in both populations can be visualized in Figure 2.
-
-
-
-
-
-
-
-
-
-Table 1. Main two clusters identified via hierarchical clustering on total Nomophobia Questionnaire for Children (NQC) scores. The Low-to-Moderate Nomophobia cluster comprises most participants, whereas the Severe Nomophobia cluster represents a smaller subgroup with notably higher mean NQC scores. The numeric range for each cluster and its percentage of the overall sample are also provided.
-ClusterNMean NQC (SD)Range% of SampleLow-to-Moderate Nomophobia1,11765.29 (17.28)32–11596.88%Severe Nomophobia36114.61 (12.71)79–1493.12%
-
-Figure 1. Hierarchical clustering dendrogram of total Nomophobia Questionnaire for Children (NQC) scores. Two distinct clusters are evident, with most participants in the low?to?moderate group (blue) and a smaller subset in the severe group (orange).
-
-Figure 2. Histogram illustrating the distribution of total NQC scores for the same sample. Blue bars represent the low?to?moderate scores, whereas orange bars indicate severe scores (??101.5). The dashed vertical line marks the empirically derived cutoff of 101.5.
-Receiver Operating Characteristic (ROC) Analysis
-To refine the severe-risk classification, membership in the “Severe Nomophobia” cluster served as the reference standard (“true” severe group) in an ROC analysis. The NQC total scores demonstrated strong discriminative capability (AUC?=?0.993, 95% CI: [0.984, 0.999]; p?<?.001). An optimal cutoff point was identified at 101.5 using a closest.topleft approach that partially weighted cluster prevalence. This threshold achieved a sensitivity of 0.889 and specificity of 0.979 (Youden’s index???0.868), see Table 2. Overall, 56 participants (4.86% of the total sample) met or surpassed the 101.5 cutoff. High specificity was prioritized to ensure that only the most severe cases of nomophobia were flagged. Furthermore, total NQC scores differed significantly between the two groups (64.79 ± 16.92 vs. 114.29 ± 11.03, p < .001, Cohen’s d = 3.06), as illustrated in Figure 2.
-
-Table 2. Optimal cutoff value identified for classifying participants into Severe vs. Low-to-Moderate Nomophobia. Abbreviations: TP = true positives, FP = false positives, FN = false negatives, TN = true negatives, AUC = area under the ROC curve, and CI = confidence interval. Sensitivity, specificity, and Youden’s index quantify the cutoff’s diagnostic performance. The chosen threshold (103.5) achieved high specificity (0.981) and acceptable sensitivity (0.829), with an AUC of 0.983.
-CutoffTPFPFNTNSensitivitySpecificityYouden’s JAUC (95% CI)101.5322441,0930.8890.9790.8680.993 (0.984–0.999)
-Validity Checks of the 101.5 Cutoff
-1. Subdimension Scores
-We examined whether children at or above the 101.5 cutoff (Severe Nomophobia) reported higher scores on each nomophobia subdimension (Psychological, Social, Physiological) compared to those below the cutoff (Low-to-Moderate Nomophobia). As shown in our continuous data (see Table?3), the Severe group exhibited significantly higher means in all three subdimensions (all ps?<?.001), with large effect sizes (Cohen’s?d ranging from 1.96 to 2.84). These findings indicate that children meeting or exceeding the cutoff show heightened symptoms across psychological, social, and physiological domains.
-2. Gender Differences
-We also compared the proportion of boys and girls in each group. Of 56 children above the cutoff, 4.21% were boys (n=23) and 5.45% were girls (n=33), with no significant difference (p=0.393, Cramer’s V = 0.03). Hence, gender did not appear to significantly influence nomophobia severity in our sample.
-3. Anxiety Associations
-Children in the Severe group showed higher STAIC State Anxiety scores (M=38.68, SD=5.64) than those below (M=36.83, SD=4.84; t=?2.36, p=0.019, Cohen’s d=0.38), indicating moderate elevation in situational anxiety. This further supports the idea that the 101.5 cutoff can differentiate participants with clinically relevant anxiety levels. The significant correlation between nomophobia severity and anxiety aligns with earlier findings (4,26,27).
-Overall, these checks affirm that our 101.5 cutoff identifies children with elevated subdimension scores and higher anxiety, confirming its utility for distinguishing those most susceptible to severe nomophobia.
-
-Table 3. Comparison of dimension?specific and total nomophobia scores, as well as state?trait anxiety levels, between children classified as Low?to?Moderate versus Severe Nomophobia (cutoff >?101.5). Means (SD) are shown for continuous variables, with p?values and effect sizes (Cohen’s d or odds ratios) indicating differences between the groups.
-FactorsNMP predicted classification (cut-off > 103,5 for positive cases)Low-to-Moderate Nomophobia (n=1181)Severe Nomophobia (n=52)p_valueEffect_SizeNomophobia – Total: 
-Mean (SD)64.53 (16.49)111.88 (10.62)<0.001Cohen's d = 2.91Nomophobia - Psychological Dimension: Mean (SD)34.09 (10.01)62.23 (7.64)<0.001Cohen's d = 2.9Nomophobia - Social Dimension: 
-Mean (SD)24.21 (7.28)39.18 (4.59)<0.001Cohen's d = 2.21Nomophobia - Physiological Dimension: Mean (SD)6.23 (1.92)10.46 (4.92)<0.001Cohen's d = 3.01STAIC State Anxiety: 
-Mean (SD)36.83 (4.84)38.68 (5.64)0.019Cohen's d = 0.38GenderMale (n)95.79% (n=525)4.21% (n=23)0.393Cramer’s V = 0.03Female (n)94.55% (n=572)5.45% (n=33)0.393Cramer’s V = 0.03
-Summary of Findings
-The combination of hierarchical clustering and ROC analysis singled out a small but distinctly severe-nomophobia group (3.12% by clustering, 4.86% by ROC) among children aged 9–13. Those meeting or surpassing the 101.5 cutoff scored considerably higher on measures of state anxiety, underscoring that even in a predominantly mild-to-moderate sample, a small subset may face serious psychological detriments. Absence of gender disparities suggests nomophobia risk is broadly similar for boys and girls at this age, at least in urban Spanish settings.
-Overall, these results highlight the practicality of a data-driven cutoff (NQC ??101.5) for identifying children who might benefit from prompt intervention, thereby facilitating targeted prevention and support strategies during a pivotal phase of their developmental trajectory.
-
-
-DISCUSSION
-
-This study’s two-step approach—hierarchical clustering followed by ROC analysis—established a refined nomophobia classification for children aged 9–13 in urban Spanish schools. The high-specificity cutoff (NQC ? 101.5) revealed that while most children (96.88%) exhibit low-to-moderate nomophobia, a small subset (3.12% by clustering, 4.86% by ROC) faces severe risk. This data-driven method adds precision to prior literature, which often uses broad percentile-based or multi-tiered (mild/moderate/severe) classifications, potentially overestimating intervention needs.
-Hierarchical clustering empirically isolated severe cases without arbitrary thresholds, while ROC analysis confirmed that scores ?101.5 best predict this group, linking to elevated State Anxiety (M=38.68 vs. 36.83, p=0.019, d=0.38). The absence of gender differences (4.66% boys vs. 5.07% girls, p=0.671) suggests nomophobia severity in this age range is not sex-driven, possibly reflecting uniform smartphone exposure or environmental influences in urban settings.
-The binary classification, while effective for identifying severe cases, overlooks potential mid-range distress. Future studies could employ latent profile analysis to explore subgroups, particularly as children age into adolescence, where moderate nomophobia might warrant lighter intervention. The urban focus, ensuring near-universal smartphone access, may limit generalizability to rural contexts. Additionally, the cross-sectional design prevents tracking whether severe nomophobia persists or evolves, necessitating longitudinal research.
-Further exploration of environmental factors—such as parenting styles or school phone policies—could clarify risk pathways. Despite these limitations, the NQC ? 101.5 cutoff offers a practical tool for detecting urban Spanish children aged 9–13 most likely to benefit from early intervention, enhancing targeted prevention efforts.
-
-CONCLUSION
-
-Combining hierarchical clustering and ROC analysis, this study defined a conservative threshold (NQC ? 101.5) to identify severe nomophobia in urban Spanish children aged 9–13. Though only 4.86% exceeded this cutoff, their moderately higher State Anxiety (p=0.019, d=0.38) underscores the psychological stakes of severe smartphone-related fears. Unlike multi-tiered approaches, this binary cutoff isolates a small at-risk group for focused action, proving robust for this pre-adolescent cohort. Prospective and cross-cultural studies are recommended to validate this threshold beyond urban Spain and track nomophobia’s trajectory into adolescence. Ultimately, this benchmark supports precise resource allocation in schools and health services, enabling early, tailored responses to curb maladaptive digital behaviors.
-
-
-
-REFERENCES
-1.	Parasuraman S, Sam AT, Yee SWK, Chuon BLC, Ren LY. Smartphone usage and increased risk of mobile phone addiction: A concurrent study. Int J Pharm Investig. 2017;7(3):125–31. 
-2.	Yildirim C, Correia AP. Exploring the dimensions of nomophobia: Development and validation of a self-reported questionnaire. Comput Human Behav. 2015;49:130–7. 
-3.	De Masi A, Wac K. The importance of smartphone connectivity in quality of life. In: Wac K, Wulfovich S, editors. Quantifying quality of life: Incorporating daily life into medicine. Cham: Springer International Publishing; 2022. p. 523–51. 
-4.	Bhattacharya S, Bashar M, Srivastava A, Singh A. NOMOPHOBIA: NO MObile PHone PhoBIA. J Family Med Prim Care. 2019;8(4):1297–300. 
-5.	Allcott H, Gentzkow M, Song L. Digital addiction. Am Econ Rev. 2022;112(7):2424–63. 
-6.	Wacks Y, Weinstein AM. Excessive smartphone use is associated with health problems in adolescents and young adults. Front Psychiatry. 2021;12:669042. 
-7.	Rodríguez-García A, Moreno-Guerrero A, López-Belmonte J. Nomophobia: An Individual’s Growing Fear of Being without a Smartphone. A Systematic Literature Review. Int J Environ Res Public Health. 2020;17(2):580. 
-8.	Jahrami H. The Relationship between Nomophobia, Insomnia, Chronotype, Phone in Proximity, Screen Time, and Sleep Duration in Adults: A Mobile Phone App-Assisted Cross-Sectional Study. Healthcare (Basel). 2023;11(10):1503. 
-9.	Gezgin DM, Cakir O, Yildirim S. The relationship between levels of nomophobia prevalence and internet addiction among high school students: the factors influencing nomophobia. Int J Res Educ Sci. 2018;4(1):215–25. 
-10.	León-Mejía A, Calvete E, Patiño-Alonso C, Machimbarrena JM, González-Cabrera J. Nomophobia Questionnaire (NMP-Q): Factorial structure and cut-off points for the Spanish version. Adicciones. 2020;33(2):137–48. 
-11.	Notara V, Vagka E, Gnardellis C, Lagiou A. The Emerging Phenomenon of Nomophobia in Young Adults: A Systematic Review Study. Addict Health. 2021;13(2):120–36. 
-12.	Rajguru AJ, Mishra AK, Bhargava R, Sarkar S, Balhara YPS. Exploring risk factors and determinants: A scoping review of factors associated with nomophobia. Indian J Psychiatry. 2024;66(7):591–602. 
-13.	Santl L, Brajkovic L, Kopilaš V. Relationship between Nomophobia, Various Emotional Difficulties, and Distress Factors among Students. Eur J Investig Health Psychol Educ. 2022;12(7):716–30. 
-14.	Tuco KG, Castro-Diaz SD, Soriano-Moreno DR, Benites-Zapata VA. Prevalence of Nomophobia in University Students: A Systematic Review and Meta-Analysis. Healthc Inform Res. 2023;29(1):40–53. 
-15.	Arpaci I, Balo?lu M, Özteke HI, Kesici S. Individual differences in the relationship between attachment and nomophobia among college students: The mediating role of mindfulness. J Med Internet Res. 2017;19(12):e404. 
-16.	Ayar D, Özalp G, Özdemir EZ, Bekta? M. The effect of problematic internet use, social appearance anxiety, and social media use on nursing students’ nomophobia levels. Comput Inform Nurs. 2018;36(12):589–95. 
-17.	Jelleli H, Hindawi O, Rebhi M, Ben Aissa M, Saidane M, Saad AR, et al. Psychometric evidence of the Arabic version of Nomophobia Questionnaire among physical education students. Psychol Res Behav Manag. 2023;16:2383–94. 
-18.	Osorio-Molina C, Martos-Cabrera MB, Membrive-Jiménez MJ, Vargas-Roman K, Suleiman-Martos N, Ortega-Campos E, et al. Smartphone addiction, risk factors and its adverse effects in nursing students: A systematic review and meta-analysis. Nurse Educ Today. 2021;98:104741. 
-19.	Schwaiger E, Tahir R. Nomophobia and its predictors in undergraduate students of Lahore, Pakistan. Heliyon. 2020;6(9):e04837. 
-20.	Kara M, Baytemir K, Inceman-Kara F. Duration of daily smartphone usage as an antecedent of nomophobia: exploring multiple mediation of loneliness and anxiety. Behav Inf Technol. 2021;40(1):85–98. 
-21.	INE. Encuesta sobre equipamiento y uso de tecnologías de información y comunicación en los hogares [Survey on equipment and use of information and communication technologies in households]. Madrid; 2024. 
-22.	Galhardo A, Loureiro D, Raimundo E, Massano-Cardoso I, Cunha M. Assessing Nomophobia: Validation Study of the European Portuguese Version of the Nomophobia Questionnaire. Community Ment Health J. 2020;56(8):1521–30. 
-23.	Hasebrink U, Livingstone S, Haddon L, Ólafsson K. Comparing children’s online opportunities and risks across Europe: Cross-national comparisons for EU Kids Online. London: EU Kids Online; 2009. 
-24.	López S, González S, Chivite CM, Ramírez-Durán M, Jódar R, Sánchez-Martínez M. Diseño y validación de una escala para medir la nomofobia en niños de 9 a 13 años [Design and validation of a scale to measure nomophobia in children 9 to 13 years of age]. Aten Primaria. 2023;55(1):102528. 
-25.	Kabali HK, Irigoyen MM, Nunez-Davis R, Budacki JG, Mohanty SH, Leister KP, et al. Exposure and use of mobile media devices by young children. Pediatrics. 2015;136(6):1044–50. 
-26.	Kuscu TD, Gumustas F, Rodopman Arman A, Goksu M. The relationship between nomophobia and psychiatric symptoms in adolescents. Int J Psychiatry Clin Pract. 2021;25(1):56–61. 
-27.	Luo J, Bei DL, Gong J, Wang MC. Classification of nomophobia among Chinese college students: Evidence from latent profile and ROC analysis. J Behav Addict. 2024;13(2):482–94. 
- 

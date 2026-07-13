@@ -1,0 +1,389 @@
+==============================================================
+      NOMOPHOBIA WAVE 2 ANALYSIS (CORRECTED VERSION)          
+==============================================================
+
+Published severe-nomophobia cutoff: NQC >= 101.5 
+Cutoff source: Jimenez-Jimenez et al. (2025), Psychology Research and Behavior Management, DOI: 10.2147/PRBM.S532429 
+
+Prepared SAV: C:\Users\Victor\Documents\Desktop\nomophobia_analysis\data\second_wave\Nomofobia N1233 Preparada.sav 
+Raw N: 1233 
+STAIC scoring instructions: C:\Users\Victor\Documents\Desktop\nomophobia_analysis\data\second_wave\instrucciones_calculo_ansiedad_rasgo.txt 
+
+--- STAIC Anxiety Scoring Audit ---
+Local instructions state that scale A must be reverse-scored before summing A + B.
+The prepared SAV is checked against the original Excel export to determine whether
+that reverse-scoring has already been applied.
+
+Positive A item audit (prepared SAV vs original Excel):
+                                           item sav_equals_excel
+@1Mesientocalmado             @1Mesientocalmado            FALSE
+@4Meencuentrodescansado @4Meencuentrodescansado            FALSE
+@6Estoyrelajado                 @6Estoyrelajado            FALSE
+@8Meencuentrosatisfecho @8Meencuentrosatisfecho            FALSE
+@9Mesientofeliz                 @9Mesientofeliz            FALSE
+@10Mesientoseguro             @10Mesientoseguro            FALSE
+@11Meencuentrobien           @11Meencuentrobien            FALSE
+@13Mesientoagradable       @13Mesientoagradable            FALSE
+@16Mesientoanimoso           @16Mesientoanimoso            FALSE
+@18Meencuentroalegre       @18Meencuentroalegre            FALSE
+                        sav_equals_4_minus_excel
+@1Mesientocalmado                           TRUE
+@4Meencuentrodescansado                     TRUE
+@6Estoyrelajado                             TRUE
+@8Meencuentrosatisfecho                     TRUE
+@9Mesientofeliz                             TRUE
+@10Mesientoseguro                           TRUE
+@11Meencuentrobien                          TRUE
+@13Mesientoagradable                        TRUE
+@16Mesientoanimoso                          TRUE
+@18Meencuentroalegre                        TRUE
+
+Negative B item audit (prepared SAV vs original Excel):
+                                               item sav_equals_excel
+@2Meencuentroinquieto         @2Meencuentroinquieto             TRUE
+@3Mesientonervioso               @3Mesientonervioso             TRUE
+@5Tengomiedo                           @5Tengomiedo             TRUE
+@7Estoypreocupado                 @7Estoypreocupado             TRUE
+@12Mesientomolesto               @12Mesientomolesto             TRUE
+@14Meencuentroatemorizado @14Meencuentroatemorizado             TRUE
+@15Meencuentroconfuso         @15Meencuentroconfuso             TRUE
+@17Mesientoangustiado         @17Mesientoangustiado             TRUE
+@19Meencuentrocontrariado @19Meencuentrocontrariado             TRUE
+@20Mesientotriste                 @20Mesientotriste             TRUE
+                          sav_equals_4_minus_excel
+@2Meencuentroinquieto                        FALSE
+@3Mesientonervioso                           FALSE
+@5Tengomiedo                                 FALSE
+@7Estoypreocupado                            FALSE
+@12Mesientomolesto                           FALSE
+@14Meencuentroatemorizado                    FALSE
+@15Meencuentroconfuso                        FALSE
+@17Mesientoangustiado                        FALSE
+@19Meencuentrocontrariado                    FALSE
+@20Mesientotriste                            FALSE
+
+Decision: the prepared SAV already stores A items in the anxiety direction.
+Therefore, this script sums SAV A items directly and does NOT apply 4 - A again.
+Excel-correct anxiety equals SAV Ansiedad: TRUE 
+
+Prepared SAV identity checks:
+AAnsiedad == rowSums(prepared A items): TRUE 
+BAnsiedad == rowSums(prepared B items): TRUE 
+Ansiedad == AAnsiedad + BAnsiedad: TRUE 
+Correlation correct Ansiedad vs double-inverted error: -0.2797415 
+Cronbach alpha for correctly oriented STAIC items, raw prepared file:
+ raw_alpha std.alpha
+  0.849857 0.8555187
+
+N after age 9-13 filter: 1154 
+Invalid all-4 NQC patterns removed: 1 
+Final analytic N: 1153 
+
+Reliability in final analytic sample:
+STAIC alpha, correctly oriented items:
+ raw_alpha std.alpha
+ 0.8468651  0.852936
+NQC alpha:
+ raw_alpha std.alpha
+ 0.9103746 0.9112609
+
+--- Descriptives ---
+Nomophobia total:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  32.00   53.00   66.00   66.83   79.00  149.00 
+STAIC anxiety, correctly scored from prepared SAV:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  20.00   24.00   28.00   28.77   32.00   56.00 
+STAIC anxiety, old double-inverted error (for audit only):
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  20.00   35.00   38.00   36.92   40.00   60.00 
+
+--- Clustering (Agnes Complete) ---
+# A tibble: 2 × 7
+  hc_cluster     N  Mean    SD   Min   Max Percentage
+       <int> <int> <dbl> <dbl> <dbl> <dbl>      <dbl>
+1          1  1117  65.3  17.3    32   112      96.9 
+2          2    36 115.   12.7    95   149       3.12
+Severe cluster label selected by highest mean NQC: 2 
+Cluster Welch t-test p-value: 3.813533e-24 
+
+--- Published Cutoff and ROC Reproduction ---
+AUC: 0.9927758 
+AUC 95% CI: 0.988081892131968 / 0.992775788321894 / 0.99746968451182 
+ROC-reproduced cutoff: 101.5 
+Published cutoff used for group analyses: 101.5 
+ROC-reproduced cutoff matches published cutoff: TRUE 
+Published cutoff source: Jimenez-Jimenez et al. (2025), Psychology Research and Behavior Management, DOI: 10.2147/PRBM.S532429 
+Published cutoff TP / FP / FN / TN: 32 / 24 / 4 / 1093 
+Published cutoff sensitivity: 0.8888889 
+Published cutoff specificity: 0.9785139 
+Published cutoff Youden index: 0.8674028 
+Severe cases by published cutoff: 56 ( 4.86 %)
+
+null device 
+          1 
+--- Cutoff Validity Checks (Corrected Anxiety) ---
+         variable n_low_mod mean_low_mod sd_low_mod n_severe mean_severe
+1  NomofobiaTotal      1097    64.525980  16.492464       56   111.87500
+2  NomofobiaPsico      1097    24.209663   7.284481       56    39.17857
+3 NomofobiaSocial      1097    34.087511  10.010195       56    62.23214
+4    NomofobiaBio      1097     6.228806   1.922203       56    10.46429
+5        Ansiedad      1097    28.546035   5.927014       56    33.14286
+  sd_severe          t       df            p   cohen_d
+1 10.619129 -31.484767 69.32579 8.517564e-43 2.9119675
+2  4.588948 -22.977071 70.00156 2.505626e-34 2.0851721
+3  7.641968 -26.427233 65.03186 1.706047e-36 2.8400478
+4  4.924759  -6.411055 55.85862 3.265663e-08 1.9584297
+5  7.751665  -4.372914 58.32927 5.124636e-05 0.7627321
+
+Pearson correlation, correctly scored anxiety vs NQC total:
+
+	Pearson's product-moment correlation
+
+data:  datos_preparada$Ansiedad and datos_preparada$NomofobiaTotal
+t = 8.1015, df = 1151, p-value = 1.375e-15
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.1769057 0.2861602
+sample estimates:
+      cor 
+0.2322654 
+
+
+Pearson correlation, old double-inverted anxiety error vs NQC total:
+
+	Pearson's product-moment correlation
+
+data:  datos_preparada$Ansiedad_double_inverted_error and datos_preparada$NomofobiaTotal
+t = 4.9921, df = 1151, p-value = 6.893e-07
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.08859089 0.20161568
+sample estimates:
+      cor 
+0.1455782 
+
+
+Sex by cutoff table:
+        
+         FALSE TRUE
+  Mujer    525   23
+  Hombre   572   33
+
+	Pearson's Chi-squared test
+
+data:  sex_table
+X-squared = 0.98393, df = 1, p-value = 0.3212
+
+Cramer's V: 0.02921236 
+
+--- EFA (7 Factors) ---
+
+Loadings:
+                                                                  ML4    ML6   
+X.1Tengoganasdeusarmimóvilcuandonopuedousarloporuntiempo           0.426       
+X.2Tengomiedodequedarmesinbateríaosincoberturaenelmóvil            0.316       
+X.3Usomimóvilparasentirmemejorcuandomesientotristeosolo                        
+X.4Mecuestanomirarmimóvil                                          0.443       
+X.5Mesientosegurocuandotengomimóvil                                            
+X.6Novoyaningúnladosinmimóvil                                                  
+X.7Usarelmóvilmehacesentirbien                                                 
+X.8Meenfadocuandomecastigansinmóvil                                0.666       
+X.9Meesimposibledejarelmóvilencasa                                 0.309       
+X.10Meenfadocuandonopuedousarelmóvil                               0.746       
+X.11Necesitorevisarlasnotificacionesdemimóvilvariasvecesaldía             0.490
+X.12Miroelteléfonoantesdelevantarme                                            
+X.13Miromiteléfonoantesdeirmeadormir                                           
+X.14Hesentidolanecesidaddetenerunmóvilporquelotienenmisamigos      0.353       
+X.15Sinotuvieramóvilnosabríacontactarconmisamigos                              
+X.16Meaburrocuandoestoyconotrosynotengocelular                                 
+X.17Sinotengomimóvilnopuedocomunicarmeconmisamigos                             
+X.18Creoqueyanomeinteresanlasactividadesqueantesmegustabanporelti              
+X.19Necesitoestarenlasredessociales                                       0.542
+X.20Mirolosmegustacadapocotiempo                                          0.479
+X.21Necesitocompartirfotosvideoscomentariosetc                            0.513
+X.22Necesitoverlasnoticiasdelosdemás                                      0.629
+X.23Sueloenterarmedeloqueocurreenmientornoatravésdelmóvil                 0.422
+X.24Creoqueporusarmuchoelmóvilhesacadopeoresnotas                              
+X.25Mecuestaconcentrarmeohacerlosdeberesporquequieroestarconelmó   0.342       
+X.26Duermomenoshorasporqueconsultoelmóvilporlanoche                            
+X.27Hedejadodehacerejercicioporqueestoyusandoelmóvil                           
+X.28Micorazónseaceleracuandonopuedousarmimóvil                                 
+X.29Mefaltaelairecuandonopuedousarelmóvil                                      
+X.30Medueleelestómagocuandonopuedousarelmóvil                                  
+X.31Avecesmesaltocomidascomomenosocomomásrápidoparapoderestarco                
+X.32Avecesdescuidomihigieneduchacepilladodedientespeinadoetc.oloh              
+                                                                  ML2    ML1   
+X.1Tengoganasdeusarmimóvilcuandonopuedousarloporuntiempo                       
+X.2Tengomiedodequedarmesinbateríaosincoberturaenelmóvil                        
+X.3Usomimóvilparasentirmemejorcuandomesientotristeosolo                        
+X.4Mecuestanomirarmimóvil                                                      
+X.5Mesientosegurocuandotengomimóvil                                            
+X.6Novoyaningúnladosinmimóvil                                             0.515
+X.7Usarelmóvilmehacesentirbien                                                 
+X.8Meenfadocuandomecastigansinmóvil                                            
+X.9Meesimposibledejarelmóvilencasa                                        0.363
+X.10Meenfadocuandonopuedousarelmóvil                                           
+X.11Necesitorevisarlasnotificacionesdemimóvilvariasvecesaldía             0.349
+X.12Miroelteléfonoantesdelevantarme                                       0.573
+X.13Miromiteléfonoantesdeirmeadormir                                      0.553
+X.14Hesentidolanecesidaddetenerunmóvilporquelotienenmisamigos                  
+X.15Sinotuvieramóvilnosabríacontactarconmisamigos                              
+X.16Meaburrocuandoestoyconotrosynotengocelular                                 
+X.17Sinotengomimóvilnopuedocomunicarmeconmisamigos                             
+X.18Creoqueyanomeinteresanlasactividadesqueantesmegustabanporelti              
+X.19Necesitoestarenlasredessociales                                       0.338
+X.20Mirolosmegustacadapocotiempo                                               
+X.21Necesitocompartirfotosvideoscomentariosetc                                 
+X.22Necesitoverlasnoticiasdelosdemás                                           
+X.23Sueloenterarmedeloqueocurreenmientornoatravésdelmóvil                      
+X.24Creoqueporusarmuchoelmóvilhesacadopeoresnotas                              
+X.25Mecuestaconcentrarmeohacerlosdeberesporquequieroestarconelmó               
+X.26Duermomenoshorasporqueconsultoelmóvilporlanoche                       0.337
+X.27Hedejadodehacerejercicioporqueestoyusandoelmóvil                           
+X.28Micorazónseaceleracuandonopuedousarmimóvil                     0.671       
+X.29Mefaltaelairecuandonopuedousarelmóvil                          0.762       
+X.30Medueleelestómagocuandonopuedousarelmóvil                      0.679       
+X.31Avecesmesaltocomidascomomenosocomomásrápidoparapoderestarco    0.388       
+X.32Avecesdescuidomihigieneduchacepilladodedientespeinadoetc.oloh              
+                                                                  ML5    ML7   
+X.1Tengoganasdeusarmimóvilcuandonopuedousarloporuntiempo                       
+X.2Tengomiedodequedarmesinbateríaosincoberturaenelmóvil                        
+X.3Usomimóvilparasentirmemejorcuandomesientotristeosolo                   0.560
+X.4Mecuestanomirarmimóvil                                                      
+X.5Mesientosegurocuandotengomimóvil                                       0.458
+X.6Novoyaningúnladosinmimóvil                                                  
+X.7Usarelmóvilmehacesentirbien                                            0.710
+X.8Meenfadocuandomecastigansinmóvil                                            
+X.9Meesimposibledejarelmóvilencasa                                             
+X.10Meenfadocuandonopuedousarelmóvil                                           
+X.11Necesitorevisarlasnotificacionesdemimóvilvariasvecesaldía                  
+X.12Miroelteléfonoantesdelevantarme                                            
+X.13Miromiteléfonoantesdeirmeadormir                                           
+X.14Hesentidolanecesidaddetenerunmóvilporquelotienenmisamigos                  
+X.15Sinotuvieramóvilnosabríacontactarconmisamigos                              
+X.16Meaburrocuandoestoyconotrosynotengocelular                                 
+X.17Sinotengomimóvilnopuedocomunicarmeconmisamigos                             
+X.18Creoqueyanomeinteresanlasactividadesqueantesmegustabanporelti  0.359       
+X.19Necesitoestarenlasredessociales                                            
+X.20Mirolosmegustacadapocotiempo                                               
+X.21Necesitocompartirfotosvideoscomentariosetc                                 
+X.22Necesitoverlasnoticiasdelosdemás                                           
+X.23Sueloenterarmedeloqueocurreenmientornoatravésdelmóvil                      
+X.24Creoqueporusarmuchoelmóvilhesacadopeoresnotas                  0.556       
+X.25Mecuestaconcentrarmeohacerlosdeberesporquequieroestarconelmó   0.537       
+X.26Duermomenoshorasporqueconsultoelmóvilporlanoche                0.496       
+X.27Hedejadodehacerejercicioporqueestoyusandoelmóvil               0.456       
+X.28Micorazónseaceleracuandonopuedousarmimóvil                                 
+X.29Mefaltaelairecuandonopuedousarelmóvil                                      
+X.30Medueleelestómagocuandonopuedousarelmóvil                                  
+X.31Avecesmesaltocomidascomomenosocomomásrápidoparapoderestarco                
+X.32Avecesdescuidomihigieneduchacepilladodedientespeinadoetc.oloh  0.423       
+                                                                  ML3   
+X.1Tengoganasdeusarmimóvilcuandonopuedousarloporuntiempo                
+X.2Tengomiedodequedarmesinbateríaosincoberturaenelmóvil                 
+X.3Usomimóvilparasentirmemejorcuandomesientotristeosolo                 
+X.4Mecuestanomirarmimóvil                                               
+X.5Mesientosegurocuandotengomimóvil                                     
+X.6Novoyaningúnladosinmimóvil                                           
+X.7Usarelmóvilmehacesentirbien                                          
+X.8Meenfadocuandomecastigansinmóvil                                     
+X.9Meesimposibledejarelmóvilencasa                                      
+X.10Meenfadocuandonopuedousarelmóvil                                    
+X.11Necesitorevisarlasnotificacionesdemimóvilvariasvecesaldía           
+X.12Miroelteléfonoantesdelevantarme                                     
+X.13Miromiteléfonoantesdeirmeadormir                                    
+X.14Hesentidolanecesidaddetenerunmóvilporquelotienenmisamigos           
+X.15Sinotuvieramóvilnosabríacontactarconmisamigos                  0.673
+X.16Meaburrocuandoestoyconotrosynotengocelular                          
+X.17Sinotengomimóvilnopuedocomunicarmeconmisamigos                 0.809
+X.18Creoqueyanomeinteresanlasactividadesqueantesmegustabanporelti       
+X.19Necesitoestarenlasredessociales                                     
+X.20Mirolosmegustacadapocotiempo                                        
+X.21Necesitocompartirfotosvideoscomentariosetc                          
+X.22Necesitoverlasnoticiasdelosdemás                                    
+X.23Sueloenterarmedeloqueocurreenmientornoatravésdelmóvil               
+X.24Creoqueporusarmuchoelmóvilhesacadopeoresnotas                       
+X.25Mecuestaconcentrarmeohacerlosdeberesporquequieroestarconelmó        
+X.26Duermomenoshorasporqueconsultoelmóvilporlanoche                     
+X.27Hedejadodehacerejercicioporqueestoyusandoelmóvil                    
+X.28Micorazónseaceleracuandonopuedousarmimóvil                          
+X.29Mefaltaelairecuandonopuedousarelmóvil                               
+X.30Medueleelestómagocuandonopuedousarelmóvil                           
+X.31Avecesmesaltocomidascomomenosocomomásrápidoparapoderestarco         
+X.32Avecesdescuidomihigieneduchacepilladodedientespeinadoetc.oloh       
+
+                 ML4   ML6   ML2   ML1   ML5   ML7   ML3
+SS loadings    2.472 2.318 2.105 2.021 1.982 1.572 1.468
+Proportion Var 0.077 0.072 0.066 0.063 0.062 0.049 0.046
+Cumulative Var 0.077 0.150 0.215 0.279 0.341 0.390 0.436
+
+Variance accounted for:
+                             ML4        ML6        ML2        ML1        ML5
+SS loadings           2.47191852 2.31821578 2.10499161 2.02101675 1.98241335
+Proportion Var        0.07724745 0.07244424 0.06578099 0.06315677 0.06195042
+Cumulative Var        0.07724745 0.14969170 0.21547268 0.27862946 0.34057988
+Proportion Explained  0.17733659 0.16630988 0.15101308 0.14498868 0.14221926
+Cumulative Proportion 0.17733659 0.34364647 0.49465955 0.63964823 0.78186749
+                             ML7        ML3
+SS loadings           1.57226409 1.46831433
+Proportion Var        0.04913325 0.04588482
+Cumulative Var        0.38971313 0.43559795
+Proportion Explained  0.11279496 0.10533755
+Cumulative Proportion 0.89466245 1.00000000
+
+--- Corrected Exploratory Model: Anxiety, Family, and Phone Use ---
+
+Call:
+lm(formula = NomofobiaTotal ~ Ansiedad + family_risk + `¿Cuántosañostienes` + 
+    sex + own_phone + Time_Since_Phone0 + social_use + daily_use, 
+    data = model_data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-44.760 -11.304  -1.148   9.491  71.175 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              50.48376    5.84321   8.640  < 2e-16 ***
+Ansiedad                  0.45710    0.08269   5.528 4.02e-08 ***
+family_risk               5.13356    0.77478   6.626 5.31e-11 ***
+`¿Cuántosañostienes`     -0.37994    0.44040  -0.863 0.388465    
+sexHombre                 1.16262    0.95577   1.216 0.224077    
+own_phoneNo              -4.77041    1.30960  -3.643 0.000282 ***
+Time_Since_Phone0         2.24100    0.41809   5.360 1.01e-07 ***
+social_useRedes sociales 10.60054    1.31715   8.048 2.09e-15 ***
+daily_useNo diario       -7.33390    1.13410  -6.467 1.48e-10 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 16.04 on 1144 degrees of freedom
+Multiple R-squared:  0.3053,	Adjusted R-squared:  0.3005 
+F-statistic: 62.85 on 8 and 1144 DF,  p-value: < 2.2e-16
+
+
+--- Exploratory Mediation Analysis ---
+Mediator: Time_Since_Phone; X: age; Y: 7-factor nomophobia score.
+This block is exploratory and is not part of the cutoff validation.
+
+Causal Mediation Analysis 
+
+Nonparametric Bootstrap Confidence Intervals with the Percentile Method
+
+               Estimate 95% CI Lower 95% CI Upper p-value    
+ACME           0.083423     0.041356     0.137677  <2e-16 ***
+ADE            0.168003     0.022728     0.316276  0.0240 *  
+Total Effect   0.251426     0.108017     0.397799  0.0004 ***
+Prop. Mediated 0.331800     0.152416     0.791920  0.0004 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Sample Size Used: 829 
+
+
+Simulations: 5000 
+
+
+==============================================================
+Corrected report written to: C:\Users\Victor\Documents\Desktop\nomophobia_analysis\outputs\figures\02_wave2_cutoff\results_wave2_comprehensive.txt 
+==============================================================
